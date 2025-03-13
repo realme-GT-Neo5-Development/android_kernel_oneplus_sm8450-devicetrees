@@ -1,0 +1,23 @@
+include $(srctree)/$(src)/../../../oplus/dtb-selection.mk
+
+oplus-display-dtbo-OVALTINE := $(if $(filter y,$(CONFIG_ARCH_CAPE)),../display/cape-sde.dtbo ovaltine-21841-display-cape-overlay.dtbo)
+oplus-display-dtbo-SENNA := $(if $(filter y,$(CONFIG_ARCH_CAPE)),../display/cape-sde.dtbo senna-22623-display-cape-overlay.dtbo senna-22624-display-cape-overlay.dtbo senna-22625-display-cape-overlay.dtbo)
+oplus-display-dtbo-UDON := $(if $(filter y,$(CONFIG_ARCH_CAPE)),../display/cape-sde.dtbo udon-22803-display-cape-overlay.dtbo)
+oplus-display-dtbo-WLY := $(if $(filter y,$(CONFIG_ARCH_WAIPIO)),../display/waipio-sde.dtbo wly-20846-display-waipio-overlay.dtbo)
+
+oplus-display-targets := \
+	../display/cape-sde.dtbo \
+	../display/waipio-sde.dtbo \
+	wly-20846-display-waipio-overlay.dtbo \
+	udon-22803-display-cape-overlay.dtbo \
+	ovaltine-21841-display-cape-overlay.dtbo \
+	senna-22623-display-cape-overlay.dtbo \
+	senna-22624-display-cape-overlay.dtbo \
+	senna-22625-display-cape-overlay.dtbo
+
+dtbo-y := $(strip $(call oplus-dtb-uniq,$(filter $(foreach family,$(oplus-dtb-selected),$(oplus-display-dtbo-$(family))),$(oplus-display-targets))))
+dtb-y :=
+
+always-y	:= $(dtbo-y) $(dtb-y)
+subdir-y	:= $(dts-dirs)
+clean-files	:= *.dtb *.dtbo
