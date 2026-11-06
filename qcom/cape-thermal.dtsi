@@ -205,7 +205,17 @@
 
 	qcom,cpufreq-cdev {
 		compatible = "qcom,cpufreq-cdev";
-		qcom,cpus = <&CPU0 &CPU4 &CPU7>;
+		cpu-cluster0 {
+			qcom,cpus = <&CPU0 &CPU1 &CPU2 &CPU3>;
+		};
+
+		cpu-cluster1 {
+			qcom,cpus = <&CPU4 &CPU5 &CPU6>;
+		};
+
+		cpu-cluster2 {
+			qcom,cpus = <&CPU7>;
+		};
 	};
 
 	qcom,devfreq-cdev {
@@ -840,19 +850,6 @@
 			cpu1_cdev {
 				trip = <&cpu1_emerg>;
 				cooling-device = <&CPU0 3 3>;
-			};
-			cpu2_cdev {
-				trip = <&cpu1_emerg>;
-				cooling-device = <&CPU0 3 3>;
-			};
-			cpu3_cdev {
-				trip = <&cpu1_emerg>;
-				cooling-device = <&CPU0 3 3>;
-			};
-			cpu4_cdev {
-				trip = <&cpu1_emerg>;
-				cooling-device = <&CPU0 3 3>;
-
 			};
 		};
 	};
