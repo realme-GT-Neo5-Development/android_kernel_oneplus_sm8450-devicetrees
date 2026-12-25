@@ -118,7 +118,15 @@
 	};
 	synaptics_tcm@0 {
 		panel = <&dsi_panel_tianma_ab389_ili7838a_1080_2412_dsc_cmd
-			&dsi_oplus_boe_rm692e5_1080_2412_dsc_cmd>;
+			&dsi_oplus_boe_rm692e5_1080_2412_dsc_cmd
+			&dsi_oplus_senna_bc_nt37705_1240_2772_dsc_cmd
+			&dsi_oplus_senna_bc_nt37705_1240_2772_dsc_cmd_04
+			&dsi_oplus_senna_bc_nt37705_06_1240_2772_dsc_cmd
+			&dsi_oplus_senna_bc_nt37705_1240_2772_dsc_cmd_evt
+			&dsi_oplus_senna22623_nt37705_1240_2772_dsc_cmd
+			&dsi_oplus_senna22623_nt37705_1240_2772_dsc_cmd_04
+			&dsi_oplus_senna22623_nt37705_06_1240_2772_dsc_cmd
+			&dsi_oplus_senna22623_nt37705_1240_2772_dsc_cmd_evt>;
 	};
 };
 
@@ -136,7 +144,15 @@
         fingerprint_dev {
             panel = <&dsi_oplus_boe_rm692e5_1080_2412_dsc_cmd
                     &dsi_oplus_ovaltine_boe_nt37705_1080_2412_dsc_cmd
-                    &dsi_panel_tianma_ab389_ili7838a_1080_2412_dsc_cmd>;
+                    &dsi_panel_tianma_ab389_ili7838a_1080_2412_dsc_cmd
+                    &dsi_oplus_senna_bc_nt37705_1240_2772_dsc_cmd
+                    &dsi_oplus_senna_bc_nt37705_1240_2772_dsc_cmd_04
+                    &dsi_oplus_senna_bc_nt37705_06_1240_2772_dsc_cmd
+                    &dsi_oplus_senna_bc_nt37705_1240_2772_dsc_cmd_evt
+                    &dsi_oplus_senna22623_nt37705_1240_2772_dsc_cmd
+                    &dsi_oplus_senna22623_nt37705_1240_2772_dsc_cmd_04
+                    &dsi_oplus_senna22623_nt37705_06_1240_2772_dsc_cmd
+                    &dsi_oplus_senna22623_nt37705_1240_2772_dsc_cmd_evt>;
         };
 };
 //#endif /*OPLUS_FEATURE_UFF_FINGERPRINT*/
